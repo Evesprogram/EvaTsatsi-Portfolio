@@ -161,7 +161,7 @@ const experienceData = [
     {
         role: "Junior Software Developer (WIL)",
         company: "Foci Group",
-        period: "Nov 2025 – December 2025",
+        period: "Nov 2025 – Dec 2025",
         highlights: [
             "Collaborated with development team on feature implementation and bug fixes",
             "Participated in daily standups and sprint planning using Agile methodology",
