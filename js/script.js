@@ -52,6 +52,19 @@ function updateThemeToggle() {
 // ===== PROJECTS DATA =====
 const projectsData = [
     {
+        id: 5,
+        title: "Fleet Management Dashboard",
+        category: "desktop",
+        tech: ["C#", "Windows Forms", "SQL", "Data Visualization"],
+        description: "Problem: Potent Conceptials (Pty) Ltd had no centralized way to monitor fuel efficiency, vehicle location, or driver safety across their fleet, risks like driver fatigue, illness, or hijacking situations, and cost drains like poor route planning and fuel waste, went unseen until it was too late. Solution: Built Certiflow360, a C# WinForms desktop application with a SQL Server backend and live GPS/mapping via Leaflet, plus an alerting system, laying the platform for fuel-intelligence tracking, smart route optimization, and driver-safety monitoring as the system expands. Outcome: A production system now in active use, giving fleet managers real-time visibility instead of reactive guesswork, later expanded with a companion Blazor Server web dashboard and automated email alerting.",
+        image: "assets/images/FleetManagement.png",
+        images: [
+            { src: "assets/images/FleetManagement.png", label: "Phase 1: Original Fleet System" },
+            { src: "assets/images/FleetManagement-Phase2.png", label: "Phase 2: Certiflow360 Desktop Rebrand" }
+        ],
+        github: "https://github.com/Evesprogram/FleetManagement-Application"
+    },
+    {
         id: 1,
         title: "College Learning Management System",
         category: "backend",
@@ -61,13 +74,13 @@ const projectsData = [
         github: "https://github.com/Evesprogram/A-College-LMS-Application"
     },
     {
-        id: 5,
-        title: "Fleet Management Dashboard",
+        id: 2,
+        title: "College Management System",
         category: "desktop",
-        tech: ["C#", "Windows Forms", "SQL", "Data Visualization"],
-        description: "Problem: Potent Conceptials (Pty) Ltd had no centralized way to monitor fuel efficiency, vehicle location, or driver safety across their fleet — risks like driver fatigue, illness, or hijacking situations, and cost drains like poor route planning and fuel waste, went unseen until it was too late. Solution: Built Certiflow360, a C# WinForms desktop application with a SQL Server backend and live GPS/mapping via Leaflet, plus an alerting system — laying the platform for fuel-intelligence tracking, smart route optimization, and driver-safety monitoring as the system expands. Outcome: A production system now in active use, giving fleet managers real-time visibility instead of reactive guesswork, later expanded with a companion Blazor Server web dashboard and automated email alerting.",
-        image: "assets/images/FleetManagement.png",
-        github: "https://github.com/Evesprogram/FleetManagement-Application"
+        tech: ["C#", ".NET 8", "Windows Forms", "SQL Server", "Microsoft.Data.SqlClient", "EPPlus"],
+        description: "Problem: Manually tracking student marks, attendance, and administrative records doesn't scale — no role separation, no reporting, no reusable admin tooling, and a high risk of errors or lost paperwork. Solution: Rebuilt from a single-form Student Management System into a full College Management System with role-based login (Admin/Lecturer), a central dashboard, and CRUD across Students, Lecturers, Courses, Modules, and Departments — including marks and attendance tracking — with reusable print-preview and Excel/CSV export built once via a shared BaseForm layer. Outcome: Reduces manual administrative work by centralizing marks, attendance, and record-keeping in one role-aware system instead of paper or disconnected spreadsheets.",
+        image: "assets/images/College-app.png",
+        github: "https://github.com/Evesprogram/CollegeApplication"
     },
     {
         id: 9,
@@ -98,15 +111,6 @@ const projectsData = [
         github: "#"
     },
     {
-        id: 2,
-        title: "College Management System",
-        category: "desktop",
-        tech: ["C#", ".NET 8", "Windows Forms", "SQL Server", "Microsoft.Data.SqlClient", "EPPlus"],
-        description: "Problem: Manually tracking student marks, attendance, and administrative records doesn't scale — no role separation, no reporting, no reusable admin tooling, and a high risk of errors or lost paperwork. Solution: Rebuilt from a single-form Student Management System into a full College Management System with role-based login (Admin/Lecturer), a central dashboard, and CRUD across Students, Lecturers, Courses, Modules, and Departments — including marks and attendance tracking — with reusable print-preview and Excel/CSV export built once via a shared BaseForm layer. Outcome: Reduces manual administrative work by centralizing marks, attendance, and record-keeping in one role-aware system instead of paper or disconnected spreadsheets.",
-        image: "assets/images/College-app.png",
-        github: "https://github.com/Evesprogram/CollegeApplication"
-    },
-    {
         id: 4,
         title: "Teller Application",
         category: "desktop",
@@ -114,6 +118,15 @@ const projectsData = [
         description: "Problem: Understanding how real banking systems handle multi-step transactions, validation, and state safely is hard to learn without building one. Solution: Built a banking simulation in C#/WinForms covering account management, transaction logging, balance tracking, and edge-case error handling across multi-step workflows. Outcome: Solidified OOP and business-logic design skills directly transferable to transactional, data-integrity-sensitive systems.",
         image: "assets/images/Teller-App.png",
         github: "#"
+    },
+    {
+        id: 11,
+        title: "Mini Budget Tracker",
+        category: "web",
+        tech: ["JavaScript (ES6)", "HTML5", "CSS3", "Chart.js", "Local Storage"],
+        description: "Problem: Personal finance tools are often too simple (no goals or budgets) or too complex for everyday use — wanted something lightweight that still supports real budgeting behavior. Solution: Built a budget tracker with category-based expense logging, savings goals, dynamic Chart.js visualizations, and local storage persistence, with unit tests covering the core calculation logic. Outcome: A working personal tool, plus practice writing tested, maintainable JS logic rather than just UI code.",
+        image: "assets/images/MiniBudgetTracker.png",
+        github: "https://github.com/Evesprogram/Mini-Budget-Tracker"
     },
     {
         id: 7,
@@ -124,15 +137,6 @@ const projectsData = [
         image: "assets/images/weather-Dashboard.png",
         github: "https://github.com/Evesprogram/Weather-App-DashBoard",
         demo: "https://weather-app-dash-board.vercel.app/"
-    },
-    {
-        id: 11,
-        title: "Mini Budget Tracker",
-        category: "web",
-        tech: ["JavaScript (ES6)", "HTML5", "CSS3", "Chart.js", "Local Storage"],
-        description: "Problem: Personal finance tools are often too simple (no goals or budgets) or too complex for everyday use — wanted something lightweight that still supports real budgeting behavior. Solution: Built a budget tracker with category-based expense logging, savings goals, dynamic Chart.js visualizations, and local storage persistence, with unit tests covering the core calculation logic. Outcome: A working personal tool, plus practice writing tested, maintainable JS logic rather than just UI code.",
-        image: "assets/images/MiniBudgetTracker.png",
-        github: "https://github.com/Evesprogram/Mini-Budget-Tracker"
     },
     {
         id: 8,
@@ -204,10 +208,23 @@ function renderProjects(filter = 'all') {
         projectCard.className = 'project-card fade-in';
         const githubLink = project.github !== '#' ? `<a href="${project.github}" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>` : '';
         const demoLink = project.demo ? `<a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="project-link project-link-demo">Live Demo</a>` : '';
+
+        const imageBlock = project.images && project.images.length > 1
+            ? `<div class="project-image project-image-carousel" data-index="0">
+                    ${project.images.map((img, i) => `<img src="${img.src}" alt="${img.label || project.title}" loading="lazy" width="400" height="250" class="${i === 0 ? 'active' : ''}" onerror="this.src='https://via.placeholder.com/400x250?text=${encodeURIComponent(project.title)}'">`).join('')}
+                    <button type="button" class="carousel-arrow carousel-prev" aria-label="Previous phase">&#8249;</button>
+                    <button type="button" class="carousel-arrow carousel-next" aria-label="Next phase">&#8250;</button>
+                    <span class="carousel-phase-label">${project.images[0].label || ''}</span>
+                    <div class="carousel-dots">
+                        ${project.images.map((img, i) => `<span class="carousel-dot ${i === 0 ? 'active' : ''}" data-dot="${i}"></span>`).join('')}
+                    </div>
+                </div>`
+            : `<div class="project-image">
+                    <img src="${project.image}" alt="${project.title}" loading="lazy" width="400" height="250" onerror="this.src='https://via.placeholder.com/400x250?text=${encodeURIComponent(project.title)}'">
+                </div>`;
+
         projectCard.innerHTML = `
-            <div class="project-image">
-                <img src="${project.image}" alt="${project.title}" loading="lazy" width="400" height="250" onerror="this.src='https://via.placeholder.com/400x250?text=${encodeURIComponent(project.title)}'">
-            </div>
+            ${imageBlock}
             <div class="project-content">
                 <h3>${project.title}</h3>
                 <p>${project.description}</p>
@@ -220,6 +237,38 @@ function renderProjects(filter = 'all') {
                 </div>
             </div>
         `;
+
+        if (project.images && project.images.length > 1) {
+            const carousel = projectCard.querySelector('.project-image-carousel');
+            const imgs = carousel.querySelectorAll('img');
+            const dots = carousel.querySelectorAll('.carousel-dot');
+            const label = carousel.querySelector('.carousel-phase-label');
+
+            const showSlide = (index) => {
+                const total = project.images.length;
+                const newIndex = (index + total) % total;
+                imgs.forEach((img, i) => img.classList.toggle('active', i === newIndex));
+                dots.forEach((dot, i) => dot.classList.toggle('active', i === newIndex));
+                label.textContent = project.images[newIndex].label || '';
+                carousel.setAttribute('data-index', newIndex);
+            };
+
+            carousel.querySelector('.carousel-prev').addEventListener('click', (e) => {
+                e.stopPropagation();
+                showSlide(parseInt(carousel.getAttribute('data-index'), 10) - 1);
+            });
+            carousel.querySelector('.carousel-next').addEventListener('click', (e) => {
+                e.stopPropagation();
+                showSlide(parseInt(carousel.getAttribute('data-index'), 10) + 1);
+            });
+            dots.forEach((dot) => {
+                dot.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    showSlide(parseInt(dot.getAttribute('data-dot'), 10));
+                });
+            });
+        }
+
         projectsGrid.appendChild(projectCard);
     });
 }
