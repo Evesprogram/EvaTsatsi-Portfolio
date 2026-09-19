@@ -57,7 +57,7 @@ const projectsData = [
         category: "desktop",
         tech: ["C#", "Windows Forms", "SQL", "Data Visualization"],
         description: "Problem: Potent Conceptials (Pty) Ltd had no centralized way to monitor fuel efficiency, vehicle location, or driver safety across their fleet, risks like driver fatigue, illness, or hijacking situations, and cost drains like poor route planning and fuel waste, went unseen until it was too late. Solution: Built Certiflow360, a C# WinForms desktop application with a SQL Server backend and live GPS/mapping via Leaflet, plus an alerting system, laying the platform for fuel-intelligence tracking, smart route optimization, and driver-safety monitoring as the system expands. Outcome: A production system now in active use, giving fleet managers real-time visibility instead of reactive guesswork, later expanded with a companion Blazor Server web dashboard and automated email alerting.",
-        image: "assets/images/FleetManagement.png",
+        image: "assets/images/FleetManaggement.png",
         images: [
             { src: "assets/images/FleetManagement.png", label: "Phase 1: Original Fleet System" },
             { src: "assets/images/FleetManagement-Phase2.png", label: "Phase 2: Certiflow360 Desktop Rebrand" }
