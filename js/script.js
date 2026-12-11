@@ -1,7 +1,7 @@
 // ===== CV TOGGLE =====
 const cvFiles = {
     dev: { path: 'assets/Eva_Tsatsi_Software_Developer_CV.pdf', filename: 'Eva_Tsatsi_Software_Developer_CV.pdf' },
-    cloud: { path: 'assets/Eva_Tsatsi_Cloud_Engineer_CV.pdf', filename: 'Eva_Tsatsi_Cloud_Engineer_CV.pdf' }
+    cloud: { path: 'assets/Eva_Tsatsi_Azure_Developer_CV.pdf', filename: 'Eva_Tsatsi_Azure_Developer_CV.pdf' }
 };
 
 const downloadCvBtn = document.getElementById('download-cv-btn');
@@ -52,6 +52,16 @@ function updateThemeToggle() {
 // ===== PROJECTS DATA =====
 const projectsData = [
     {
+        id: 12,
+        title: "SkillSwap SA",
+        category: "web",
+        tech: ["React", "TypeScript", "ASP.NET Core (.NET 10)", "PostgreSQL", "Entity Framework Core", "JWT", "Docker"],
+        description: "Problem: Practical training is expensive in South Africa, and many people with useful skills have nobody to teach them to. Solution: Built with a team of four, a community platform where members list what they can teach and want to learn, get matched with someone nearby, send swap requests, contact each other by email or WhatsApp, and review each other after the session. I designed the database and EF Core foundation (7 tables, 10 relationships, constraints that prevent duplicate reviews), rebuilt the hosting on Render, Neon and Vercel after Azure free-tier quota limits blocked deployment, and fixed the integration issues found at review. Outcome: Live and working end to end, from sign-up to swap to review, delivered through the Techbridle Foundation programme. The demo runs on free hosting, so the first load can take up to a minute.",
+        image: "assets/images/SkillSwap.jpg",
+        github: "https://github.com/Evesprogram/SkillSwap",
+        demo: "https://sprintmasters-skillswap.vercel.app/"
+    },
+    {
         id: 5,
         title: "Fleet Management Dashboard",
         category: "desktop",
@@ -69,7 +79,7 @@ const projectsData = [
         title: "College Learning Management System",
         category: "backend",
         tech: ["ASP.NET Core MVC", "SQL", "C#", "Entity Framework"],
-        description: "Problem: Institutions relying on manual or ad hoc processes for enrollment and course management face access-control gaps and data integrity risks. Solution: Built a full-stack ASP.NET Core MVC web application with role-based access control, secure authentication, and CRUD-driven course/enrollment management backed by Entity Framework and SQL Server. Outcome: A working multi-role system (student/instructor/admin) demonstrating secure, database-backed web architecture — the same pattern I now apply on real client and production work.",
+        description: "Problem: Institutions relying on manual or ad hoc processes for enrollment and course management face access-control gaps and data integrity risks. Solution: Built a full-stack ASP.NET Core MVC web application with role-based access control, secure authentication, and CRUD-driven course/enrollment management backed by Entity Framework and SQL Server. Outcome: A working multi-role system (student/instructor/admin) demonstrating secure, database-backed web architecture, the same pattern I now apply on real client and production work.",
         image: "assets/images/CollegeLMS.png",
         github: "https://github.com/Evesprogram/A-College-LMS-Application"
     },
@@ -78,13 +88,13 @@ const projectsData = [
         title: "College Management System",
         category: "desktop",
         tech: ["C#", ".NET 8", "Windows Forms", "SQL Server", "Microsoft.Data.SqlClient", "EPPlus"],
-        description: "Problem: Manually tracking student marks, attendance, and administrative records doesn't scale — no role separation, no reporting, no reusable admin tooling, and a high risk of errors or lost paperwork. Solution: Rebuilt from a single-form Student Management System into a full College Management System with role-based login (Admin/Lecturer), a central dashboard, and CRUD across Students, Lecturers, Courses, Modules, and Departments — including marks and attendance tracking — with reusable print-preview and Excel/CSV export built once via a shared BaseForm layer. Outcome: Reduces manual administrative work by centralizing marks, attendance, and record-keeping in one role-aware system instead of paper or disconnected spreadsheets.",
+        description: "Problem: Manually tracking student marks, attendance, and administrative records doesn't scale: no role separation, no reporting, no reusable admin tooling, and a high risk of errors or lost paperwork. Solution: Rebuilt from a single-form Student Management System into a full College Management System with role-based login (Admin/Lecturer), a central dashboard, and CRUD across Students, Lecturers, Courses, Modules, and Departments, including marks and attendance tracking, with reusable print-preview and Excel/CSV export built once via a shared BaseForm layer. Outcome: Reduces manual administrative work by centralizing marks, attendance, and record-keeping in one role-aware system instead of paper or disconnected spreadsheets.",
         image: "assets/images/College-app.png",
         github: "https://github.com/Evesprogram/CollegeApplication"
     },
     {
         id: 9,
-        title: "First Keys Advisory — Property Services Website",
+        title: "First Keys Advisory: Property Services Website",
         category: "web",
         tech: ["HTML5", "CSS3", "JavaScript", "WhatsApp Business API", "Vercel"],
         description: "Problem: A registered South African estate agent needed a professional web presence with a low-friction way for prospective clients to make contact. Solution: Built and deployed a responsive marketing site with a click-to-WhatsApp booking flow as the primary conversion path, a floating WhatsApp button, and a structured enquiry form with type-based routing. Outcome: Live, client-facing site that gets a visitor from 'interested' to 'conversation started' in one tap, with zero form friction.",
@@ -94,19 +104,19 @@ const projectsData = [
     },
     {
         id: 10,
-        title: "DCF Research Institute — Clinical Data Quality Dashboard",
+        title: "DCF Research Institute: Clinical Data Quality Dashboard",
         category: "analytics",
         tech: ["Power BI", "DAX", "Excel/CSV", "Data Analysis"],
         description: "Problem: A clinical research organization had 420 recurring Data Correction Forms (DCFs) raised between 2022–2025, with no clear visibility into why errors kept happening or which sites were driving them. Solution: Built Power BI dashboards tracking trigger sources, error categories, site performance, and turnaround time, then delivered a corrective-action plan to stakeholders. Outcome: Found that 98.3% of errors were pre-analytical and that just 3 sites accounted for 65% of all DCFs; median resolution time improved from 19 days (2022) to 6 days (2024).",
         image: "assets/images/DCFResearchInstitute.png",
-        github: "https://github.com/Evesprogram/DCF-Research-Institute"
+        github: "#"
     },
     {
         id: 6,
         title: "Power BI Dashboard",
         category: "analytics",
         tech: ["Power BI", "Data Transformation", "DAX", "SQL"],
-        description: "Problem: Raw operational data is hard to act on without structure — stakeholders needed to see trends and KPIs at a glance rather than parsing spreadsheets. Solution: Cleaned and transformed raw datasets, then built interactive Power BI dashboards with DAX-driven KPI measures for reporting. Outcome: Turned static spreadsheet data into a tool stakeholders could use directly for decision-making, without needing to interpret raw numbers themselves.",
+        description: "Problem: Raw operational data is hard to act on without structure, so stakeholders needed to see trends and KPIs at a glance rather than parsing spreadsheets. Solution: Cleaned and transformed raw datasets, then built interactive Power BI dashboards with DAX-driven KPI measures for reporting. Outcome: Turned static spreadsheet data into a tool stakeholders could use directly for decision-making, without needing to interpret raw numbers themselves.",
         image: "assets/images/PowerBI-Dashboard.png",
         github: "#"
     },
@@ -124,7 +134,7 @@ const projectsData = [
         title: "Mini Budget Tracker",
         category: "web",
         tech: ["JavaScript (ES6)", "HTML5", "CSS3", "Chart.js", "Local Storage"],
-        description: "Problem: Personal finance tools are often too simple (no goals or budgets) or too complex for everyday use — wanted something lightweight that still supports real budgeting behavior. Solution: Built a budget tracker with category-based expense logging, savings goals, dynamic Chart.js visualizations, and local storage persistence, with unit tests covering the core calculation logic. Outcome: A working personal tool, plus practice writing tested, maintainable JS logic rather than just UI code.",
+        description: "Problem: Personal finance tools are often too simple (no goals or budgets) or too complex for everyday use, so I wanted something lightweight that still supports real budgeting behavior. Solution: Built a budget tracker with category-based expense logging, savings goals, dynamic Chart.js visualizations, and local storage persistence, with unit tests covering the core calculation logic. Outcome: A working personal tool, plus practice writing tested, maintainable JS logic rather than just UI code.",
         image: "assets/images/MiniBudgetTracker.png",
         github: "https://github.com/Evesprogram/Mini-Budget-Tracker"
     },
@@ -133,7 +143,7 @@ const projectsData = [
         title: "Weather Dashboard",
         category: "web",
         tech: ["JavaScript", "HTML5", "CSS3", "REST API", "Async/Await"],
-        description: "Problem: Needed a first real-world project to prove out JavaScript fundamentals and API consumption beyond tutorials. Solution: Built a responsive weather app consuming the Open-Meteo REST API with async/await, dynamic UI updates, and local storage for user preferences. Outcome: My first shipped web project — solidified the JS and API-integration fundamentals that every later project builds on.",
+        description: "Problem: Needed a first real-world project to prove out JavaScript fundamentals and API consumption beyond tutorials. Solution: Built a responsive weather app consuming the Open-Meteo REST API with async/await, dynamic UI updates, and local storage for user preferences. Outcome: My first shipped web project that solidified the JS and API-integration fundamentals that every later project builds on.",
         image: "assets/images/weather-Dashboard.png",
         github: "https://github.com/Evesprogram/Weather-App-DashBoard",
         demo: "https://weather-app-dash-board.vercel.app/"
