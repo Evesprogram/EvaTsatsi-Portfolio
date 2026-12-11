@@ -1063,3 +1063,34 @@ p {
 ::-webkit-scrollbar-thumb:hover {
     background: var(--secondary-color);
 }
+
+/* ===== TECHBRIDLE CERTIFICATE THUMBNAIL ===== */
+.cert-thumb {
+    display: block;
+    margin-top: 1.25rem;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.cert-thumb:hover {
+    border-color: var(--accent-teal);
+    box-shadow: 0 8px 18px rgba(0, 168, 168, 0.15);
+}
+
+.cert-thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cert-caption {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    background: var(--card-bg);
+}
